@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>全方位居家服務清單 | Homework Tech.</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            background-color: #f8fafc;
+            color: #1e293b;
+        }
+        .service-card {
+            transition: all 0.2s ease-in-out;
+        }
+        .service-card:active {
+            transform: scale(0.97);
+            background-color: #f1f5f9;
+        }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-list > div {
+            animation: fadeIn 0.4s ease forwards;
+            opacity: 0;
+        }
+        .animate-list > div:nth-child(1) { animation-delay: 0.1s; }
+        .animate-list > div:nth-child(2) { animation-delay: 0.15s; }
+        .animate-list > div:nth-child(3) { animation-delay: 0.2s; }
+        .animate-list > div:nth-child(4) { animation-delay: 0.25s; }
+        .animate-list > div:nth-child(5) { animation-delay: 0.3s; }
+        .animate-list > div:nth-child(6) { animation-delay: 0.35s; }
+        .animate-list > div:nth-child(7) { animation-delay: 0.4s; }
+        .animate-list > div:nth-child(8) { animation-delay: 0.45s; }
+        .animate-list > div:nth-child(9) { animation-delay: 0.5s; }
+
+        /* LOGO 融入樣式 */
+        .logo-blend-white {
+            filter: brightness(0) invert(1);
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body class="pb-32">
+
+    <!-- Header Section -->
+    <header class="bg-slate-900 text-white p-10 rounded-b-[3rem] shadow-2xl mb-8 relative overflow-hidden">
+        <!-- 背景 LOGO 浮水印 (取代原本的星星) -->
+        <div class="absolute top-0 right-0 p-8 opacity-[0.05] pointer-events-none translate-x-10 -translate-y-5">
+            <img src="homework_tech_icon_v2.png" alt="Logo Watermark" style="width: 180px; height: 180px; object-fit: contain;">
+        </div>
+        
+        <div class="relative z-10">
+            <div class="flex items-center gap-2 mb-6">
+                <!-- 品牌 LOGO (取代原本的小圖示) -->
+                <div class="bg-blue-600/20 p-2 rounded-xl backdrop-blur-sm border border-blue-500/20">
+                    <img src="homework_tech_icon_v2.png" alt="Homework Tech Icon" class="w-6 h-6 logo-blend-white">
+                </div>
+                <span class="text-xs font-bold tracking-[0.4em] uppercase text-blue-400">Homework Tech.</span>
+            </div>
+            <h1 class="text-3xl font-black mb-3 tracking-tighter">居家服務全清單</h1>
+            <p class="text-slate-400 text-sm font-medium leading-relaxed max-w-[85%]">
+                專為屋主設計的科技服務閉環，<br>從極致防護到智慧收納，一次到位。
+            </p>
+        </div>
+    </header>
+
+    <!-- Main Service List -->
+    <main class="px-6 space-y-4 animate-list">
+        
+        <!-- 核心服務 1: 居家鍍膜 (High Priority) -->
+        <div class="service-card bg-white p-6 rounded-[2rem] shadow-xl border-2 border-blue-600 relative overflow-hidden">
+            <div class="absolute top-0 right-0 bg-blue-600 text-white text-[10px] px-4 py-1 rounded-bl-2xl font-black uppercase tracking-widest">
+                熱門首選
+            </div>
+            <div class="flex items-center gap-5">
+                <div class="w-14 h-14 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center shadow-inner overflow-hidden">
+                    <!-- 使用彩色版 Icon 做為服務標誌 -->
+                    <img src="homework_tech_icon_v2.png" alt="Service Icon" class="w-8 h-8 object-contain">
+                </div>
+                <div class="flex-grow">
+                    <h3 class="font-black text-lg text-slate-900">居家鍍膜作業</h3>
+                    <p class="text-xs text-slate-500 font-medium">廚房、衛浴長效疏水與抗汙保護</p>
+                </div>
+                <div class="shrink-0">
+                    <a href="https://lin.ee/oko8XSQ" class="bg-blue-600 text-white px-5 py-2 rounded-2xl text-xs font-black shadow-lg shadow-blue-200 block">預約</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 服務 2: 智慧收納導航系統 -->
+        <div class="service-card bg-white p-5 rounded-[1.5rem] shadow-sm border border-slate-100 flex items-center gap-4">
+            <div class="w-12 h-12 bg-slate-50 text-slate-400 rounded-2xl flex items-center justify-center">
+                <i data-lucide="map-pin" size="22"></i>
+            </div>
+            <div class="flex-grow">
+                <h3 class="font-bold text-slate-800">智慧收納導航系統</h3>
+                <p class="text-[10px] text-slate-400 font-medium">數位化空間管理與 Label ID 綁定</p>
+            </div>
+            <span class="text-[10px] font-bold bg-slate-100 text-slate-400 px-3 py-1 rounded-full shrink-0">預約制</span>
+        </div>
+
+        <!-- 服務 3: 到府整理諮詢 -->
+        <div class="service-card bg-white p-5 rounded-[1.5rem] shadow-sm border border-slate-100 flex items-center gap-4">
+            <div class="w-12 h-12 bg-slate-50 text-slate-400 rounded-2xl flex items-center justify-center">
+                <i data-lucide="box" size="22"></i>
+            </div>
+            <div class="flex-grow">
+                <h3 class="font-bold text-slate-800">專業到府整理諮詢</h3>
+                <p class="text-[10px] text-slate-400 font-medium">職人到府規劃，釋放生活空間感</p>
+            </div>
+            <span class="text-[10px] font-bold bg-slate-100 text-slate-400 px-3 py-1 rounded-full shrink-0">預約制</span>
+        </div>
+
+        <!-- 服務 4: 環境淨化 -->
+        <div class="service-card bg-white p-5 rounded-[1.5rem] shadow-sm border border-slate-100 flex items-center gap-4">
+            <div class="w-12 h-12 bg-slate-50 text-slate-400 rounded-2xl flex items-center justify-center">
+                <i data-lucide="wind" size="22"></i>
+            </div>
+            <div class="flex-grow">
+                <h3 class="font-bold text-slate-800">深度環境淨化工程</h3>
+                <p class="text-[10px] text-slate-400 font-medium">針對塵蟎、病菌的醫療級空間管理</p>
+            </div>
+            <span class="text-[10px] font-bold bg-slate-100 text-slate-400 px-3 py-1 rounded-full shrink-0">預約制</span>
+        </div>
+
+        <!-- 服務 5: 無毒防蟲 -->
+        <div class="service-card bg-white p-5 rounded-[1.5rem] shadow-sm border border-slate-100 flex items-center gap-4">
+            <div class="w-12 h-12 bg-slate-50 text-slate-400 rounded-2xl flex items-center justify-center">
+                <i data-lucide="leaf" size="22"></i>
+            </div>
+            <div class="flex-grow">
+                <h3 class="font-bold text-slate-800">無毒防蟲害系統</h3>
+                <p class="text-[10px] text-slate-400 font-medium">對寵物、孩童安全的長期害蟲防護</p>
+            </div>
+            <span class="text-[10px] font-bold bg-slate-100 text-slate-400 px-3 py-1 rounded-full shrink-0">預約制</span>
+        </div>
+
+        <!-- 服務 6: 美學佈置 -->
+        <div class="service-card bg-white p-5 rounded-[1.5rem] shadow-sm border border-slate-100 flex items-center gap-4">
+            <div class="w-12 h-12 bg-slate-50 text-slate-400 rounded-2xl flex items-center justify-center">
+                <i data-lucide="palette" size="22"></i>
+            </div>
+            <div class="flex-grow">
+                <h3 class="font-bold text-slate-800">美學佈置建議服務</h3>
+                <p class="text-[10px] text-slate-400 font-medium">軟裝顧問到府，打造專屬居家風格</p>
+            </div>
+            <span class="text-[10px] font-bold bg-slate-100 text-slate-400 px-3 py-1 rounded-full shrink-0">預約制</span>
+        </div>
+
+        <!-- 服務 7: 搬遷助手 -->
+        <div class="service-card bg-white p-5 rounded-[1.5rem] shadow-sm border border-slate-100 flex items-center gap-4">
+            <div class="w-12 h-12 bg-slate-50 text-slate-400 rounded-2xl flex items-center justify-center">
+                <i data-lucide="truck" size="22"></i>
+            </div>
+            <div class="flex-grow">
+                <h3 class="font-bold text-slate-800">新家搬遷全程助手</h3>
+                <p class="text-[10px] text-slate-400 font-medium">免動手搬家，從打包到新家定位</p>
+            </div>
+            <span class="text-[10px] font-bold bg-slate-100 text-slate-400 px-3 py-1 rounded-full shrink-0">預約制</span>
+        </div>
+
+        <!-- 服務 8: 維修整合 -->
+        <div class="service-card bg-white p-5 rounded-[1.5rem] shadow-sm border border-slate-100 flex items-center gap-4">
+            <div class="w-12 h-12 bg-slate-50 text-slate-400 rounded-2xl flex items-center justify-center">
+                <i data-lucide="hammer" size="22"></i>
+            </div>
+            <div class="flex-grow">
+                <h3 class="font-bold text-slate-800">居家維修整合窗口</h3>
+                <p class="text-[10px] text-slate-400 font-medium">水電修繕、家具組裝等全能型窗口</p>
+            </div>
+            <span class="text-[10px] font-bold bg-slate-100 text-slate-400 px-3 py-1 rounded-full shrink-0">預約制</span>
+        </div>
+
+        <!-- 服務 9: 長期管家 -->
+        <div class="service-card bg-white p-5 rounded-[1.5rem] shadow-sm border border-slate-100 flex items-center gap-4">
+            <div class="w-12 h-12 bg-slate-50 text-slate-400 rounded-2xl flex items-center justify-center">
+                <i data-lucide="user-check" size="22"></i>
+            </div>
+            <div class="flex-grow">
+                <h3 class="font-bold text-slate-800">長期居家管家服務</h3>
+                <p class="text-[10px] text-slate-400 font-medium">定期巡檢、年度深度保養的專屬代理</p>
+            </div>
+            <span class="text-[10px] font-bold bg-slate-100 text-slate-400 px-3 py-1 rounded-full shrink-0">預約制</span>
+        </div>
+
+    </main>
+
+    <!-- Floating Footer Action -->
+    <div class="fixed bottom-0 left-0 right-0 p-6 glass-nav border-t border-slate-100">
+        <a href="https://lin.ee/oko8XSQ" class="w-full bg-slate-900 text-white py-4 rounded-2xl font-black text-center flex items-center justify-center gap-3 shadow-2xl active:scale-95 transition-all">
+            <div className="flex items-center gap-2">
+                <img src="homework_tech_icon_v2.png" alt="Btn Icon" class="w-5 h-5 logo-blend-white mr-1">
+                <span>諮詢專屬居家服務規劃</span>
+            </div>
+        </a>
+    </div>
+
+    <script>
+        // 初始化 Lucide 圖標
+        lucide.createIcons();
+    </script>
+</body>
+</html>
